@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pool-cue-1",
+    "name": "Aspen Pool Cue — 58\"",
+    "category": "Pool cues",
+    "price_gbp": 89.0,
+    "description": "Two‑piece pool cue with Irish linen wrap and 13mm tip. Balanced for league play.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_POOL_CUE_1"
+  },
+  {
+    "id": "pool-cue-2",
+    "name": "Carbon Pro Pool Cue — 58\"",
+    "category": "Pool cues",
+    "price_gbp": 249.0,
+    "description": "Low‑deflection carbon shaft for consistent cue‑ball control. 12.5mm tip.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_POOL_CUE_2"
+  },
+  {
+    "id": "snooker-cue-1",
+    "name": "Ash Snooker Cue — 57\"",
+    "category": "Snooker cues",
+    "price_gbp": 129.0,
+    "description": "Traditional ash cue with brass ferrule and 9.5mm tip. Classic feel.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_SNOOKER_CUE_1"
+  },
+  {
+    "id": "snooker-cue-2",
+    "name": "Premium Ash Snooker Cue — 58\"",
+    "category": "Snooker cues",
+    "price_gbp": 219.0,
+    "description": "Hand‑selected ash, ebony butt, 9.8mm tip. Designed for precision.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_SNOOKER_CUE_2"
+  },
+  {
+    "id": "case-1",
+    "name": "Hard Cue Case — 1x1",
+    "category": "Cases",
+    "price_gbp": 39.0,
+    "description": "Compact hard case for one cue butt + one shaft. Shoulder strap included.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_CASE_1"
+  },
+  {
+    "id": "chalk-1",
+    "name": "Premium Chalk (Box of 12)",
+    "category": "Accessories",
+    "price_gbp": 12.0,
+    "description": "High‑grip chalk for reduced miscues. Suitable for pool and snooker.",
+    "image": "assets/placeholder.svg",
+    "payment_link": "https://buy.stripe.com/REPLACE_ME_CHALK_1"
+  }
+]

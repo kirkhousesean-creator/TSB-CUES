@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Example Cue Shop</title>
+  <meta name="description" content="Pool and snooker cues, cases, and accessories. Simple online ordering."/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="#">
+        <div class="logo">CS</div>
+        <span>Example Cue Shop</span>
+      </a>
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#shipping">Shipping</a>
+        <a href="#returns">Returns</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <div>
+        <h1>Pool & snooker cues that play as good as they look.</h1>
+        <p>
+          This is a ready-to-deploy starter store: fast, low-cost, and simple.
+          Products are managed in a single <strong>products.json</strong> file.
+          Payments are handled using <strong>Stripe Payment Links</strong> or your preferred provider.
+        </p>
+        <div class="ctaRow">
+          <a class="btn primary" href="#shop">Browse products</a>
+          <a class="btn" href="#contact">Ask a question</a>
+        </div>
+        <div class="badges">
+          <div class="badge">No platform monthly fee</div>
+          <div class="badge">Works on free hosting</div>
+          <div class="badge">Mobile-friendly</div>
+        </div>
+      </div>
+      <div class="heroCard">
+        <div class="notice">
+          <strong>Important:</strong> Online card payments always involve processing costs (card networks + payment provider).
+          If someone promises “no fees”, check the small print.
+          This template is designed to keep <em>monthly</em> costs at £0 by using free hosting; you only pay per transaction to your payment provider.
+        </div>
+        <div style="height:12px"></div>
+        <div class="small">
+          Tip: replace the “Buy now” links in <strong>products.json</strong> with your real Stripe Payment Links (or PayPal links/buttons).
+        </div>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="controls">
+        <div class="search">
+          <input id="q" type="search" placeholder="Search cues, tips, shafts, cases…"/>
+        </div>
+        <div class="filters">
+          <select id="cat">
+            <option value="All">All categories</option>
+          </select>
+          <select id="sort">
+            <option value="featured">Sort: Featured</option>
+            <option value="price_asc">Price: Low to high</option>
+            <option value="price_desc">Price: High to low</option>
+            <option value="name_asc">Name: A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite"></div>
+    </section>
+
+    <section id="shipping" style="margin-top:26px">
+      <h2>Shipping</h2>
+      <div class="small">
+        Add your shipping policy here (carriers, dispatch times, tracking, international delivery, etc.).
+      </div>
+    </section>
+
+    <section id="returns" style="margin-top:18px">
+      <h2>Returns</h2>
+      <div class="small">
+        Add your returns policy here. Consider: return window, condition, return postage, and how refunds are issued.
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h2>Contact</h2>
+      <div class="small">This form uses your email client. Replace with your own contact method if preferred.</div>
+      <div style="height:10px"></div>
+      <form onsubmit="this.action='mailto:YOUR_EMAIL@example.com?subject=' + encodeURIComponent(document.getElementById('subject').value) + '&body=' + encodeURIComponent(document.getElementById('message').value);">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <input id="subject" placeholder="Subject (e.g., Order question)" style="padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--text);outline:none"/>
+          <input placeholder="Your name (optional)" style="padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--text);outline:none"/>
+        </div>
+        <div style="height:10px"></div>
+        <textarea id="message" rows="6" placeholder="Message" style="width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--text);outline:none"></textarea>
+        <div style="height:10px"></div>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Example Cue Shop</div>
+      <div>Built as a static site (fast + low overhead).</div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="app.js"></script>
+</body>
+</html>
